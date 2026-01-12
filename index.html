@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>FlashMaster Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-wrapper">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-bolt"></i> FlashMaster
+            </div>
+            <div class="stats">
+                <span id="card-count">0</span> Kart
+            </div>
+        </header>
+
+        <main>
+            <section id="list-view" class="view active-view">
+                <div class="filter-bar">
+                    <h3>Kartlarım</h3>
+                </div>
+                
+                <div id="cards-container" class="cards-grid">
+                    </div>
+
+                <div id="empty-state" class="empty-state hidden">
+                    <i class="fa-regular fa-folder-open"></i>
+                    <p>Henüz kart eklemedin.</p>
+                    <small>Sağ alttaki butona bas!</small>
+                </div>
+            </section>
+
+            <section id="add-view" class="view">
+                <div class="form-card">
+                    <h2>Yeni Kart Oluştur</h2>
+                    
+                    <div class="input-group">
+                        <label>Soru</label>
+                        <input type="text" id="inp-q" placeholder="Örn: CSS'te Flexbox nedir?" autocomplete="off">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Cevap</label>
+                        <textarea id="inp-a" rows="5" placeholder="Cevabı buraya yaz..."></textarea>
+                    </div>
+
+                    <div class="actions">
+                        <button id="btn-cancel" class="btn-ghost">Vazgeç</button>
+                        <button id="btn-save" class="btn-gradient">Kaydet <i class="fa-solid fa-check"></i></button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <button id="fab-add" class="fab">
+            <i class="fa-solid fa-plus"></i>
+        </button>
+    </div>
+
+    <div id="toast" class="toast">İşlem Başarılı</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
