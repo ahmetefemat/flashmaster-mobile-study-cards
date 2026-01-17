@@ -26,9 +26,9 @@ Bu proje, harici bir kütüphane veya framework kullanılmadan **Vanilla JS** il
 * ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) **HTML5:** Semantik yapı.
 * ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) **CSS3:** Flexbox, Grid, CSS Variables, Keyframe Animasyonları.
 * ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) **JavaScript (ES6+):** DOM Manipülasyonu, LocalStorage API.
+## 📂 Proje Yapısı
 
-'''
- 📂 Proje Yapısı
+```text
 FlashMaster-Pro/
 ├── index.html      # Ana HTML yapısı
 ├── style.css       # Tüm stiller, animasyonlar ve responsive kurallar
